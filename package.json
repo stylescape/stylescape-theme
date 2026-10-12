@@ -106,7 +106,7 @@
   },
   "peerDependencies": {
     "sass": "^1.93.0",
-    "stylescape": ">=0.5.1"
+    "stylescape": ">=0.5.2"
   },
   "peerDependenciesMeta": {
     "sass": {
@@ -130,7 +130,7 @@
     "prettier": "^3.9.9",
     "sass": "^1.105.1",
     "storybook": "^10.6.1",
-    "stylescape": "^0.5.1",
+    "stylescape": "^0.5.2",
     "typescript": "^7.0.2",
     "vite": "^8.3.4"
   }

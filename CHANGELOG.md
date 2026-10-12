@@ -6,6 +6,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Update Stylescape core to 0.5.2 and require that version or newer as the peer.
+
 ### Fixed
 
 - The tag-triggered `Publish Package` workflow runs on the Node version in
