@@ -121,7 +121,7 @@
     "@storybook/addon-a11y": "^10.6.9",
     "@storybook/addon-docs": "^10.6.9",
     "@storybook/addon-themes": "^10.6.9",
-    "@storybook/web-components-vite": "^10.6.9",
+    "@storybook/web-components-vite": "^11.0.1",
     "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
