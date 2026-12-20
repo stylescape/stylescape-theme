@@ -130,7 +130,7 @@
     "prettier": "^3.10.2",
     "sass": "^1.109.0",
     "storybook": "^10.6.1",
-    "stylescape": "^0.5.7",
+    "stylescape": "^0.5.8",
     "typescript": "^7.0.2",
     "vite": "^8.4.2"
   }
